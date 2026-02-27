@@ -1,0 +1,15 @@
+.registerForm {
+    display: flex;
+    justify-content: start;
+
+}
+.registerBtn {
+    margin: 10px 0;
+}
+.inputField {
+  padding: 10px;
+  margin: 10px 0;
+  margin-right: 10px;
+  border: none;
+  border-radius: 5px;
+}

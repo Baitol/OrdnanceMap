@@ -1,0 +1,38 @@
+.navbar {
+  display: flex;                   /* Використовуємо flexbox для вирівнювання елементів */
+  justify-content: start;   /* Розташовуємо елементи по краях */
+  align-items: center;             /* Вертикальне вирівнювання по центру */
+  padding: 15px;                   /* Відступи */
+  background-color: #333;          /* Колір фону */
+  color: white;                    /* Колір тексту */
+  box-sizing: border-box;          /* Враховуємо відступи в ширині */
+  width: 100vw;
+  max-width: 1720px;
+}
+
+.linkItem {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.linkItem:hover {
+  color: #f1f1f1;
+}
+
+.logoutBtn {
+  margin-left: auto;              /* Це переміщає кнопку на праву сторону */
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+.logoutBtn:hover {
+  border-color: #f1f1f1;           /* Колір бордера при наведенні */
+}

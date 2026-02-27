@@ -1,0 +1,4 @@
+.popup *:not(.maplibregl-popup-tip .maplibregl-marker) {
+    color: black;
+    /* padding: 10px; */
+}
